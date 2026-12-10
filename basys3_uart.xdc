@@ -1,5 +1,3 @@
-## Basys-3 XDC starter
-## Verify pin locations for the exact board revision before implementation.
 set_property PACKAGE_PIN W5 [get_ports clk]
 set_property IOSTANDARD LVCMOS33 [get_ports clk]
 create_clock -add -name sys_clk_pin -period 10.000 -waveform {0 5} [get_ports clk]
@@ -17,6 +15,3 @@ set_property PACKAGE_PIN W14 [get_ports {led[6]}]
 set_property PACKAGE_PIN W13 [get_ports {led[7]}]
 set_property IOSTANDARD LVCMOS33 [get_ports {led[*]}]
 
-## UART pins are intentionally not assigned here because the board's USB-UART
-## routing depends on the board schematic/revision. Assign verified pins for
-## uart_tx_pin and uart_rx_pin before using external serial communication.
